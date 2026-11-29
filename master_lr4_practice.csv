@@ -19745,3 +19745,33 @@ DateTime,Activity,Value
 2026-11-27 14:49:30-05:00,Weight Recorded,9.24
 2026-11-27 17:24:17-05:00,Weight Recorded,9.26
 2026-11-27 20:48:52-05:00,Weight Recorded,9.9
+2026-11-28 04:12:54-05:00,Weight Recorded,9.59
+2026-11-28 04:57:40-05:00,Weight Recorded,9.57
+2026-11-28 06:06:15-05:00,Weight Recorded,3.76
+2026-11-28 06:07:55-05:00,Weight Recorded,8.78
+2026-11-28 09:56:40-05:00,Weight Recorded,9.61
+2026-11-28 17:21:23-05:00,DFILevelPercent,
+2026-11-28 17:21:27-05:00,Clean Cycles,3342
+2026-11-28 17:21:27-05:00,Clean Cycle In Progress,
+2026-11-28 17:22:15-05:00,Cycle Interrupted,
+2026-11-28 17:23:49-05:00,LitterBoxStatus.DRAWER_FULL,
+2026-11-28 17:23:49-05:00,DFILevelPercent,
+2026-11-28 17:24:53-05:00,Clean Cycle Complete,
+2026-11-28 17:36:23-05:00,DFILevelPercent,
+2026-11-28 17:39:41-05:00,Cycle Interrupted,
+2026-11-28 17:39:54-05:00,LitterBoxStatus.BONNET_REMOVED,
+2026-11-28 17:49:20-05:00,Cat Detected,
+2026-11-28 17:49:22-05:00,Cat Detected,
+2026-11-28 17:50:32-05:00,Clean Cycle In Progress,
+2026-11-28 17:50:32-05:00,Clean Cycles,3343
+2026-11-28 17:50:52-05:00,DFILevelPercent,
+2026-11-28 17:51:58-05:00,Clean Cycle Complete,
+2026-11-28 21:25:48-05:00,Cat Detected,
+2026-11-28 21:26:32-05:00,Weight Recorded,9.87
+2026-11-28 21:33:40-05:00,Weight Recorded,9.64
+2026-11-28 21:40:41-05:00,Clean Cycles,3344
+2026-11-28 21:40:41-05:00,Clean Cycle In Progress,
+2026-11-28 21:41:46-05:00,DFILevelPercent,
+2026-11-28 21:42:31-05:00,Cycle Interrupted,
+2026-11-28 21:42:44-05:00,Litter Dispensed: 97,
+2026-11-28 21:44:12-05:00,Clean Cycle Complete,
