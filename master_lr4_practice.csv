@@ -21075,3 +21075,108 @@ DateTime,Activity,Value
 2026-12-22 23:36:20-05:00,Cycle Interrupted,
 2026-12-22 23:37:55-05:00,DFILevelPercent,
 2026-12-22 23:39:02-05:00,Clean Cycle Complete,
+2026-12-23 04:03:07-05:00,Cat Detected,
+2026-12-23 04:04:06-05:00,Weight Recorded,11.73
+2026-12-23 04:11:07-05:00,Clean Cycle In Progress,
+2026-12-23 04:11:07-05:00,Clean Cycles,3485
+2026-12-23 04:11:26-05:00,Cycle Interrupted,
+2026-12-23 04:13:10-05:00,Cycle Interrupted,
+2026-12-23 04:14:48-05:00,DFILevelPercent,
+2026-12-23 04:15:36-05:00,Litter Dispensed: 94,
+2026-12-23 04:15:59-05:00,Clean Cycle Complete,
+2026-12-23 04:26:52-05:00,Cat Detected,
+2026-12-23 04:27:35-05:00,Weight Recorded,11.58
+2026-12-23 04:30:37-05:00,Weight Recorded,9.19
+2026-12-23 04:37:38-05:00,Clean Cycles,3486
+2026-12-23 04:37:38-05:00,Clean Cycle In Progress,
+2026-12-23 04:37:59-05:00,Cycle Interrupted,
+2026-12-23 04:39:42-05:00,Cycle Interrupted,
+2026-12-23 04:41:20-05:00,DFILevelPercent,
+2026-12-23 04:42:27-05:00,Clean Cycle Complete,
+2026-12-23 05:20:04-05:00,Cat Detected,
+2026-12-23 05:22:18-05:00,Weight Recorded,9.23
+2026-12-23 05:32:05-05:00,Weight Recorded,9.39
+2026-12-23 05:41:05-05:00,Clean Cycles,3487
+2026-12-23 05:41:05-05:00,Clean Cycle In Progress,
+2026-12-23 05:41:25-05:00,Cycle Interrupted,
+2026-12-23 05:43:10-05:00,Cycle Interrupted,
+2026-12-23 05:44:47-05:00,DFILevelPercent,
+2026-12-23 05:45:54-05:00,Clean Cycle Complete,
+2026-12-23 07:15:12-05:00,Cat Detected,
+2026-12-23 07:16:43-05:00,Weight Recorded,11.59
+2026-12-23 07:19:13-05:00,Clean Cycles,3488
+2026-12-23 07:19:14-05:00,Clean Cycle In Progress,
+2026-12-23 07:19:33-05:00,Cycle Interrupted,
+2026-12-23 07:21:18-05:00,Cycle Interrupted,
+2026-12-23 07:22:56-05:00,DFILevelPercent,
+2026-12-23 07:24:03-05:00,Clean Cycle Complete,
+2026-12-23 07:24:54-05:00,Cat Detected,
+2026-12-23 07:25:58-05:00,Weight Recorded,9.31
+2026-12-23 07:31:40-05:00,Weight Recorded,9.29
+2026-12-23 07:38:41-05:00,Clean Cycles,3489
+2026-12-23 07:38:42-05:00,Clean Cycle In Progress,
+2026-12-23 07:39:05-05:00,Cycle Interrupted,
+2026-12-23 07:40:46-05:00,Cycle Interrupted,
+2026-12-23 07:42:24-05:00,DFILevelPercent,
+2026-12-23 07:43:13-05:00,Litter Dispensed: 95,
+2026-12-23 07:43:36-05:00,Clean Cycle Complete,
+2026-12-23 07:44:52-05:00,Cat Detected,
+2026-12-23 07:46:24-05:00,Weight Recorded,9.17
+2026-12-23 07:54:47-05:00,Clean Cycles,3490
+2026-12-23 07:54:47-05:00,Clean Cycle In Progress,
+2026-12-23 07:55:06-05:00,Cycle Interrupted,
+2026-12-23 07:56:51-05:00,Cycle Interrupted,
+2026-12-23 07:58:30-05:00,DFILevelPercent,
+2026-12-23 07:59:37-05:00,Clean Cycle Complete,
+2026-12-23 09:22:54-05:00,Cat Detected,
+2026-12-23 09:23:15-05:00,Weight Recorded,9.33
+2026-12-23 09:30:16-05:00,Clean Cycles,3491
+2026-12-23 09:30:16-05:00,Clean Cycle In Progress,
+2026-12-23 09:30:39-05:00,Cycle Interrupted,
+2026-12-23 09:32:20-05:00,Cycle Interrupted,
+2026-12-23 09:33:58-05:00,DFILevelPercent,
+2026-12-23 09:35:05-05:00,Clean Cycle Complete,
+2026-12-23 17:36:05-05:00,Cat Detected,
+2026-12-23 17:36:40-05:00,Weight Recorded,9.46
+2026-12-23 17:41:29-05:00,Weight Recorded,11.82
+2026-12-23 17:48:30-05:00,Clean Cycles,3492
+2026-12-23 17:48:30-05:00,Clean Cycle In Progress,
+2026-12-23 17:48:47-05:00,Cycle Interrupted,
+2026-12-23 17:49:58-05:00,Cycle Interrupted,
+2026-12-23 17:51:41-05:00,Cycle Interrupted,
+2026-12-23 17:53:00-05:00,Cycle Interrupted,
+2026-12-23 17:53:44-05:00,DFILevelPercent,
+2026-12-23 17:54:09-05:00,Cycle Interrupted,
+2026-12-23 17:55:05-05:00,Clean Cycle Complete,
+2026-12-23 19:04:23-05:00,Cat Detected,
+2026-12-23 19:11:27-05:00,Clean Cycles,3493
+2026-12-23 19:11:27-05:00,Clean Cycle In Progress,
+2026-12-23 19:11:49-05:00,Cycle Interrupted,
+2026-12-23 19:13:29-05:00,Cycle Interrupted,
+2026-12-23 19:15:05-05:00,DFILevelPercent,
+2026-12-23 19:16:11-05:00,Clean Cycle Complete,
+2026-12-23 19:48:23-05:00,Cat Detected,
+2026-12-23 19:57:25-05:00,Clean Cycle In Progress,
+2026-12-23 19:57:25-05:00,Clean Cycles,3494
+2026-12-23 19:57:48-05:00,Cycle Interrupted,
+2026-12-23 19:59:26-05:00,Cycle Interrupted,
+2026-12-23 20:01:03-05:00,DFILevelPercent,
+2026-12-23 20:02:09-05:00,Clean Cycle Complete,
+2026-12-23 20:39:11-05:00,Cat Detected,
+2026-12-23 20:48:13-05:00,Clean Cycle In Progress,
+2026-12-23 20:48:13-05:00,Clean Cycles,3495
+2026-12-23 20:48:33-05:00,Cycle Interrupted,
+2026-12-23 20:49:27-05:00,Cycle Interrupted,
+2026-12-23 20:51:11-05:00,Cycle Interrupted,
+2026-12-23 20:52:47-05:00,DFILevelPercent,
+2026-12-23 20:53:53-05:00,Clean Cycle Complete,
+2026-12-23 21:24:39-05:00,Cat Detected,
+2026-12-23 23:00:22-05:00,Cat Detected,
+2026-12-23 23:01:05-05:00,Weight Recorded,11.42
+2026-12-23 23:08:06-05:00,Clean Cycles,3496
+2026-12-23 23:08:06-05:00,Clean Cycle In Progress,
+2026-12-23 23:08:24-05:00,Cycle Interrupted,
+2026-12-23 23:09:18-05:00,Cycle Interrupted,
+2026-12-23 23:10:59-05:00,Cycle Interrupted,
+2026-12-23 23:12:35-05:00,DFILevelPercent,
+2026-12-23 23:13:42-05:00,Clean Cycle Complete,
